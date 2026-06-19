@@ -1,0 +1,7 @@
+node_modules/
+*.csv
+*.log
+.env
+dist/
+__pycache__/
+.codex_logs/
